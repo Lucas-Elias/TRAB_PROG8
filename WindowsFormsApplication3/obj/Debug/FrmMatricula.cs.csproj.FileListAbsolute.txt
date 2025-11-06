@@ -1,0 +1,4 @@
+c:\users\fatec\documents\visual studio 2015\Projects\WindowsFormsApplication3\WindowsFormsApplication3\obj\Debug\FrmMatricula.cs.csprojResolveAssemblyReference.cache
+c:\users\fatec\documents\visual studio 2015\Projects\WindowsFormsApplication3\WindowsFormsApplication3\obj\Debug\SistemaCursos.FrmMatricula.resources
+c:\users\fatec\documents\visual studio 2015\Projects\WindowsFormsApplication3\WindowsFormsApplication3\obj\Debug\WindowsFormsApplication3.Properties.Resources.resources
+c:\users\fatec\documents\visual studio 2015\Projects\WindowsFormsApplication3\WindowsFormsApplication3\obj\Debug\FrmMatricula.cs.csproj.GenerateResource.Cache

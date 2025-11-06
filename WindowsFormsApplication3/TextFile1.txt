@@ -1,0 +1,86 @@
+﻿# ========================
+# Visual Studio / .NET
+# ========================
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.tmp
+*.bak
+*.swp
+
+## VS user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Debug and release folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Generated files
+*.aps
+*.ncb
+*.opendb
+*.tlog
+*.idb
+*.ipch
+*.ilk
+
+## Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+nuget.exe
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Publish outputs
+publish/
+_PublishedWebsites/
+*.Publish.xml
+
+## Backup & misc
+*.dbmdl
+*.bak
+*.old
+*.tmp
+*.orig
+
+## Windows Form Designer files cache
+*.resources
+*.DesignTime.*
+*.Designer.cs~*
+*.Designer.vb~*
+
+## Environment
+.env
+.env.*
+
+## IDE and editor
+.idea/
+*.vscode/
+*.code-workspace
+
+# ========================
+# End of .gitignore
+# ========================
